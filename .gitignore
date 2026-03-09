@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+build/
+app/build/
+reorder/build/
+local.properties
+*.iml
+*.class
+.DS_Store
